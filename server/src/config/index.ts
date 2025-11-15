@@ -30,21 +30,20 @@ const envSchema = z.object({
   JWT_REFRESH_SECRET: z.string().min(32),
   JWT_REFRESH_EXPIRES_IN: z.string().default('7d'),
   
-  // Solana
-  SOLANA_RPC_URL: z.string().url(),
-  SOLANA_WS_URL: z.string().url(),
-  SOLANA_NETWORK: z.enum(['mainnet-beta', 'testnet', 'devnet']).default('devnet'),
-  CASINO_PROGRAM_ID: z.string(),
-  CASINO_KEYPAIR_PATH: z.string().optional(),
+  // Coreum
+  COREUM_RPC_URL: z.string().url(),
+  COREUM_REST_URL: z.string().url(),
+  COREUM_NETWORK: z.enum(['mainnet', 'testnet']).default('testnet'),
+  COREUM_CHAIN_ID: z.string(),
+  CASINO_CONTRACT_ADDRESS: z.string().optional(),
   
   // Security
   CORS_ORIGIN: z.string().default('http://localhost:5173'),
   RATE_LIMIT_MAX: z.string().transform(Number).default('100'),
   BCRYPT_ROUNDS: z.string().transform(Number).default('12'),
   
-  // External Services
-  SWITCHBOARD_PROGRAM_ID: z.string().optional(),
-  CHAINLINK_PROGRAM_ID: z.string().optional(),
+  // External Services (Oracle integrations)
+  ORACLE_CONTRACT_ADDRESS: z.string().optional(),
   
   // Monitoring
   SENTRY_DSN: z.string().optional(),
@@ -133,14 +132,14 @@ export const config = {
     refreshExpiresIn: env.JWT_REFRESH_EXPIRES_IN,
   },
   
-  solana: {
-    rpcUrl: env.SOLANA_RPC_URL,
-    wsUrl: env.SOLANA_WS_URL,
-    network: env.SOLANA_NETWORK,
-    casinoProgram: env.CASINO_PROGRAM_ID,
-    keypairPath: env.CASINO_KEYPAIR_PATH,
-    commitment: 'confirmed' as const,
-    confirmTransactionInitialTimeout: 60000,
+  coreum: {
+    rpcUrl: env.COREUM_RPC_URL,
+    restUrl: env.COREUM_REST_URL,
+    network: env.COREUM_NETWORK,
+    chainId: env.COREUM_CHAIN_ID,
+    casinoContract: env.CASINO_CONTRACT_ADDRESS,
+    gasPrice: '0.1ucore',
+    confirmTransactionTimeout: 60000,
   },
   
   security: {

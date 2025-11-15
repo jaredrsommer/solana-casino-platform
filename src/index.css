@@ -6,13 +6,13 @@
 @tailwind utilities;
 
 :root {
-  /* Enhanced Dark Theme */
-  --background: #0a0a0f;
-  --background-gradient: linear-gradient(135deg, #0a0a0f 0%, #1a0a1f 50%, #0a1a0f 100%);
-  --background-secondary: #0f0f14;
-  --sidebar: #1a1b1e;
-  --card: rgba(30, 31, 35, 0.95);
-  --card-hover: rgba(44, 45, 50, 0.95);
+  /* Enhanced Dark Theme - Coreum Branding */
+  --background: #0a0f0a;
+  --background-gradient: linear-gradient(135deg, #0a0f0a 0%, #0a1f1a 50%, #0f1a0a 100%);
+  --background-secondary: #0f140f;
+  --sidebar: #1a1e1a;
+  --card: rgba(30, 35, 31, 0.95);
+  --card-hover: rgba(44, 50, 45, 0.95);
   --card-glass: rgba(255, 255, 255, 0.05);
   --border: rgba(255, 255, 255, 0.1);
   --border-hover: rgba(255, 255, 255, 0.2);
@@ -20,13 +20,13 @@
   --text-secondary: #a0a0a0;
   --text-muted: #666666;
 
-  /* Enhanced Color Palette */
-  --accent: #00d4ff;
-  --accent-hover: #00b8e6;
-  --accent-glow: rgba(0, 212, 255, 0.3);
-  --secondary: #ff6b35;
-  --secondary-hover: #e55a2b;
-  --secondary-glow: rgba(255, 107, 53, 0.3);
+  /* Enhanced Color Palette - Coreum Green Theme */
+  --accent: #25D695;
+  --accent-hover: #1fc080;
+  --accent-glow: rgba(37, 214, 149, 0.3);
+  --secondary: #00bfa5;
+  --secondary-hover: #00a892;
+  --secondary-glow: rgba(0, 191, 165, 0.3);
 
   /* Status Colors */
   --success: #00ff88;
@@ -74,7 +74,7 @@
 
 /* Prevent flash of unstyled content */
 html, body, #root, main {
-  background: #0a0a0f !important;
+  background: #0a0f0a !important;
   color: #ffffff;
   margin: 0;
   padding: 0;
