@@ -1,7 +1,7 @@
-# 🎰 Solana Casino Platform 🚀
-A next-generation, fully decentralized casino platform built on Solana blockchain with enterprise-grade architecture, comprehensive testing, and production-ready infrastructure. Transform any Solana token into a fully-featured casino ecosystem with advanced gaming features, real-time analytics, and institutional-grade security.
+# 🎰 Coreum Casino Platform 🚀
+A next-generation, fully decentralized casino platform built on Coreum blockchain with enterprise-grade architecture, comprehensive testing, and production-ready infrastructure. Transform any Coreum token into a fully-featured casino ecosystem with advanced gaming features, real-time analytics, and institutional-grade security.
 
-![Solana Casino Platform](https://raw.githubusercontent.com/AP3X-Dev/Solana-Casino/refs/heads/main/public/slots.png)
+![Coreum Casino Platform](https://raw.githubusercontent.com/AP3X-Dev/Solana-Casino/refs/heads/main/public/slots.png)
 
 ## 🆕 Latest Updates (v1.3.2)
 
@@ -40,7 +40,7 @@ A next-generation, fully decentralized casino platform built on Solana blockchai
 - All games use SHA256-based provably fair algorithms with client and server seed verification
 
 ### 🪙 Token Integration
-- **Universal Compatibility**: Support for any SPL token
+- **Universal Compatibility**: Support for any Coreum native token or CW20 token
 - **Custom Liquidity Pools**: Set initial liquidity and betting limits
 - **Dynamic Multipliers**: Automatically adjusted based on pool size
 - **Treasury Management**: Built-in tools for managing house funds
@@ -99,10 +99,10 @@ const generateResult = () => {
 ```
 
 ### Token Integration
-1. Connect your SPL token
+1. Connect your Coreum token (native or CW20)
 2. Set initial liquidity pool
 3. Configure betting limits
-4. Deploy casino contract
+4. Deploy casino CosmWasm contract
 
 ### Security Features
 - Multi-signature treasury management
@@ -112,12 +112,12 @@ const generateResult = () => {
 
 ## 📊 House Edge & Economics
 
-| Game Type  | House Edge | Min Bet | Max Bet | Max Payout |
-|------------|------------|---------|---------|------------|
-| Coin Flip  | 5%         | 0.1 SOL | Dynamic | 1.95x      |
-| Dice Roll  | 5%         | 0.1 SOL | Dynamic | Variable   |
-| Slots      | 5%         | 0.1 SOL | Dynamic | 25x        |
-| Roulette   | 5%         | 0.1 SOL | Dynamic | 36x        |
+| Game Type  | House Edge | Min Bet  | Max Bet | Max Payout |
+|------------|------------|----------|---------|------------|
+| Coin Flip  | 5%         | 0.1 CORE | Dynamic | 1.95x      |
+| Dice Roll  | 5%         | 0.1 CORE | Dynamic | Variable   |
+| Slots      | 5%         | 0.1 CORE | Dynamic | 25x        |
+| Roulette   | 5%         | 0.1 CORE | Dynamic | 36x        |
 
 Max bets are dynamically adjusted based on:
 - Liquidity pool size
@@ -127,7 +127,7 @@ Max bets are dynamically adjusted based on:
 ### Platform Fee
 
 A 1% fee is applied to all transactions and sent to the platform's development and maintenance wallet:
-- Wallet Address: `GeG6GYJCB4jRnNkztjyd29F6NgBVr1vJ83bwrxJD1S67`
+- Wallet Address: `core1[UPDATE_WITH_YOUR_COREUM_ADDRESS]`
 - Fee Amount: 1% of each bet
 - Purpose: Platform development, maintenance, and community initiatives
 - Transparency: All fees are recorded in the transaction history
@@ -135,16 +135,16 @@ A 1% fee is applied to all transactions and sent to the platform's development a
 ## 🚀 Getting Started
 
 ### For Token Creators
-1. Connect your Solana wallet
-2. Enter your token's SPL address
+1. Connect your Keplr or Leap wallet
+2. Enter your token's address (native or CW20)
 3. Set initial parameters:
    - House edge
    - Betting limits
    - Initial liquidity
-4. Deploy your casino
+4. Deploy your casino CosmWasm contract
 
 ### For Players
-1. Connect Phantom or other Solana wallet
+1. Connect Keplr, Leap, or Cosmostation wallet
 2. Select game and token
 3. Place bets and track results
 4. Withdraw winnings instantly
@@ -164,7 +164,8 @@ npm run build
 
 ### Tech Stack
 - **Frontend**: React, TypeScript, Tailwind CSS, Framer Motion
-- **Blockchain**: Solana Web3.js, Wallet Adapter
+- **Blockchain**: CosmJS, Coreum SDK, Keplr Wallet Integration
+- **Smart Contracts**: CosmWasm (Rust)
 - **Animation**: Framer Motion for physics-based animations
 - **Sound**: Web Audio API for immersive sound effects
 - **State Management**: Zustand for global state
@@ -199,7 +200,7 @@ npm run build
 
 ## 📞 Support & Resources
 
-- Documentation: [docs.solanacasino.com](https://docs.solanacasino.com)
+- Coreum Docs: [docs.coreum.dev](https://docs.coreum.dev)
 - Discord: [0xRust](https://discord.gg/548238300847144971)
 - Twitter: [@Manokil](https://x.com/0xManokil)
 - Telegram: [@Manokil](https://t.me/Rust0x_726)
@@ -219,8 +220,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- Solana Foundation
-- Phantom Wallet team
+- Coreum Foundation
+- Keplr and Leap wallet teams
+- CosmWasm developers
 - Framer Motion for animation capabilities
 - Lucide React for beautiful icons
 - Our amazing community of developers

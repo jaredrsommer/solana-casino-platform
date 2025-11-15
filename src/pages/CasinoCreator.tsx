@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '../components/WalletProvider';
 import { Settings, Coins, MessageSquare } from 'lucide-react';
 
 const CasinoCreator = () => {
@@ -20,7 +20,7 @@ const CasinoCreator = () => {
       <div className="text-center">
         <h1 className="text-4xl font-bold mb-4">Create Your Casino</h1>
         <p className="text-gray-400">
-          Launch your own casino for your Solana or SPL tokens in minutes
+          Launch your own casino for your Coreum native or CW20 tokens in minutes
         </p>
       </div>
 

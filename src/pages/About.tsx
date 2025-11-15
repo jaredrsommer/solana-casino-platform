@@ -10,13 +10,13 @@ const About = () => {
         <div className="max-w-6xl mx-auto px-4 pt-12 pb-20 relative">
           <div className="text-center space-y-6 max-w-3xl mx-auto">
             <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white to-[var(--accent)] bg-clip-text text-transparent">
-              About Solana Casino Platform
+              About Coreum Casino Platform
             </h1>
             <p className="text-xl text-[var(--text-secondary)] max-w-2xl mx-auto mb-8">
-              A revolutionary platform that transforms any Solana token into a fully-featured casino ecosystem with provably fair games and seamless integration.
+              A revolutionary platform that transforms any Coreum token into a fully-featured casino ecosystem with provably fair games and seamless integration.
             </p>
             <div className="mt-8 rounded-xl overflow-hidden shadow-2xl border border-[var(--accent)]/30 max-w-2xl mx-auto">
-              <img src="/slots.png" alt="Solana Casino Slots Game" className="w-full h-auto" />
+              <img src="/slots.png" alt="Coreum Casino Slots Game" className="w-full h-auto" />
             </div>
           </div>
         </div>
@@ -27,7 +27,7 @@ const About = () => {
         <div className="bg-[var(--card)] rounded-2xl p-12 border border-[var(--border)]">
           <h2 className="text-3xl font-bold mb-6 text-white">Our Mission</h2>
           <p className="text-lg text-white mb-6">
-            We're building the most engaging and transparent gaming platform on Solana. Our mission is to provide token creators with powerful tools to engage their communities through provably fair games, while offering players a seamless and enjoyable gaming experience.
+            We're building the most engaging and transparent gaming platform on Coreum. Our mission is to provide token creators with powerful tools to engage their communities through provably fair games, while offering players a seamless and enjoyable gaming experience.
           </p>
           <p className="text-lg text-white mb-6">
             We believe in the power of blockchain technology to revolutionize online gaming by providing transparency, fairness, and community ownership. Our platform is designed to be accessible to everyone, from experienced crypto users to newcomers.
@@ -39,7 +39,7 @@ const About = () => {
             </p>
             <div className="flex items-center space-x-2 text-white">
               <span className="font-medium">Recipient Address:</span>
-              <code className="bg-[var(--background)] px-2 py-1 rounded text-sm">GeG6GYJCB4jRnNkztjyd29F6NgBVr1vJ83bwrxJD1S67</code>
+              <code className="bg-[var(--background)] px-2 py-1 rounded text-sm">core1[UPDATE_WITH_YOUR_COREUM_ADDRESS]</code>
             </div>
           </div>
         </div>
@@ -67,7 +67,7 @@ const About = () => {
           <FeatureCard
             icon={<Coins className="w-8 h-8" />}
             title="Token Compatible"
-            description="Support for any SPL token with custom liquidity pools and treasury management"
+            description="Support for any Coreum native token or CW20 token with custom liquidity pools and treasury management"
           />
           <FeatureCard
             icon={<Code className="w-8 h-8" />}
@@ -120,10 +120,10 @@ const About = () => {
               version="v1.0.0"
               date="January 2025"
               title="Initial Release"
-              description="First public release of the Solana Casino Platform."
+              description="First public release of the Coreum Casino Platform."
               features={[
                 "Basic CoinFlip and DiceRoll games",
-                "Wallet integration with Phantom",
+                "Wallet integration with Keplr and Leap",
                 "Provably fair system foundation",
                 "Basic dashboard and game selection",
                 "Responsive design for mobile and desktop"
